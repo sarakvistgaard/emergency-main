@@ -1,7 +1,32 @@
 @font-face {
   font-family: "Rubik";
-  src: url("../fonts/Rubik-VariableFont_wght.woff2") format("woff2-variations"),
+  src:
+    url("../fonts/Rubik-VariableFont_wght.woff2") format("woff2-variations"),
     url("/fonts/Rubik-Regular.woff") format("woff");
   font-weight: 200 700;
+  font-style: normal;
+}
+
+.joti-one-regular {
+  font-family: "Joti One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ribeye-marrow-regular {
+  font-family: "Ribeye Marrow", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.inika-regular {
+  font-family: "Inika", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.inika-bold {
+  font-family: "Inika", serif;
+  font-weight: 700;
   font-style: normal;
 }

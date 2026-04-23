@@ -3,13 +3,20 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 body {
   font-family: var(--font-family-sans);
   color: var(--color-text);
   background-color: var(--color-bg);
 }
 header {
-  height: min-content;
+  height: 10vh;
   background-color: var(--color-head-bg);
 }
 #main-disclamer {
@@ -27,13 +34,11 @@ header {
   column-gap: 1rem;
 }
 main section {
-  padding: 20px;
+  /* padding: 20px; */
   border-radius: var(--border-radius);
 }
 h1 {
   font-size: var(--font-h1-size);
-  font-weight: var(--font-weight-bold);
-  color: var(--color-text-inverted);
   margin: 5px 0;
   line-height: 1.3rem;
   text-align: left;
@@ -44,8 +49,9 @@ h1 {
   margin: 40px 0 20px 0;
   padding: 15px 30px;
   background-color: var(--color-head-bg);
-  font-size: var(--font-h2-size);
+  font-size: var(--font-h1-size);
 }
+
 #instruction p {
   grid-column: 1/-1;
   margin-bottom: 20px;
@@ -93,7 +99,6 @@ nav a {
   color: var(--color-text-logotype);
   font-size: var(--font-logotype-size);
   font-weight: var(--font-weight-medium);
-  width: max-content;
   margin-left: 1rem;
 }
 /* Global menu */
@@ -120,8 +125,310 @@ nav a:active {
 /* FOOTER */
 footer {
   background-color: var(--color-head-bg);
+  height: 100px;
+border-top: 1px solid black;
+margin-top: 0.3rem;
 }
 
 footer a {
-  font-size: 0.7rem;
+  font-size: 0.8rem;
 }
+
+/*************************** egen styling af forsiden ************************/
+
+
+
+header {
+  border: 1px solid black;
+}
+
+.menuItem{
+  border-radius: 20px;
+  box-shadow: 3px 3px rgb(63, 62, 62);
+  background-color: rgb(187, 187, 223);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  display: block;
+}
+
+.menuItem:hover {
+  scale: 1.2;
+  background-color: rgb(144, 193, 144);
+}
+
+.dark_light_btn{
+  padding: 10px;
+  border: none;
+  margin: 24px;
+}
+
+.logo img{
+  height: 100px;
+}
+
+.breakingnews {
+  background-color: #d96a53;
+  border-bottom: 1px solid black;
+  font-weight: normal;
+  padding: 5px;
+  height: 5vh;
+  display: flex;
+  align-items: center;
+}
+
+.forside_teaser {
+  border: 1.5px solid black;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding-left: 20px;
+  padding-right: 20px;
+  background-color: white;
+  border-radius: 20px;
+  min-height: 400px;
+  background-color: #a4b7c2;;
+  /* padding: 20px; */
+}
+
+.forside_teaser img{
+  padding: 20px;
+}
+
+.forside_teaser p{
+  margin-top: 3rem;
+}
+
+
+.artikel_popover {
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.artikel_popover img{
+  border-radius: 5px;
+}
+
+[popover]:popover-open {
+  max-height: 100ch;
+  max-width: 90vh;
+  width: 60vw;
+  height: 80vh;
+  margin: auto;
+}
+
+/* styling af tekst i artikel når den er åben */
+
+[popover]:popover-open h3{
+  font-family: "Ribeye Marrow", serif;
+  margin: 3rem;
+  font-size: 1.5rem;
+}
+
+[popover]:popover-open p{
+  margin-inline: 3rem;
+  font-family: "Inika", serif;
+  line-height: 150%;
+}
+
+[popover]:popover-open .underrubrik{
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+[popover]:popover-open img{
+  padding: 30px;
+}
+
+[popover]:popover-open h4{
+  font-family: "Inika", serif;
+  font-size: 1.2rem;
+  margin-inline: 3rem;
+  margin-top: 4rem;
+  margin-bottom: 1rem;
+}
+
+[popover]:popover-open button{
+  margin: 3rem;
+}
+
+.liste{
+  margin-left: 4rem;
+  list-style-type: circle;
+  font-family: "Inika", serif;
+  line-height: 150%;
+  padding: 20px;
+}
+
+[popover]::backdrop{
+  backdrop-filter: blur(20px);
+}
+
+/* effekt på popover element */
+[popover] {
+  transition: 1s ease-in;
+  opacity: 0;
+}
+
+:popover-open {
+  opacity: 1;
+}
+
+@starting-style {
+  :popover-open {
+    opacity: 0;
+  }
+}
+
+
+
+.farvetkolonne {
+  padding: 0;
+  /* background-color: var(--color-img-teasers); */
+  display: grid;
+place-items: center;
+}
+
+.col2{
+  display: grid;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+.overskriftforside  {
+  font-size: 2rem;
+  line-height: 180%;
+  margin: 2rem;
+  font-family: "Joti One", serif;
+  color: var(--overskrift);
+-webkit-text-stroke: 0.5px var(--color-text);
+
+  
+}
+
+
+
+.teaser_overskrift{
+  font-family: "Ribeye Marrow", serif;
+  -webkit-text-stroke: 0.3px black;
+  letter-spacing: 3px;
+}
+
+.artikel_overskrift{
+  font-family:"Inika", serif;
+  font-weight: 700; 
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.underrubrik{
+  line-height: 130%;
+  margin: 2rem;
+}
+
+.svg_knap, .artikel_knap{
+  border: 1px solid black;
+  width: fit-content;
+  height: fit-content;
+  padding: 10px;
+  padding-inline: 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  background-color: var(--color-news-col);
+  margin-top: 2rem;
+  color: var( --btn-text);
+  box-shadow: 3px 3px rgb(82, 79, 79);
+}
+
+.svg_knap_div{
+  display: flex;
+  justify-content: flex-end;
+}
+
+p{
+  font-family: "Inika", serif;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.p_artikler{
+  font-size: 0.8rem;
+}
+
+
+
+
+
+/****************************** Animationer **************************/
+
+/* grøn bar i toppen, som viser hvor langt nede man er på siden */
+html::before {
+  content: "";
+  inset: 0;
+  background-color: rgb(61, 93, 56);
+
+  /* block size det er højden, (en anden måde at skrive højde på) som særger for at den opfører sig osm en lille kasse */
+  block-size: 4px;
+
+  /* i animationen skriver vi "both" på fill-mode gør at animationen bliver i stillingen, så den ikke "hopper" tilbage til startpunkt. Det er "both" der gør at den røde linje vil være helt fyldt ud når man er nede i bunden af siden, og forbliver der --> visuel indikator for hvad der er sket (altså at vi er nået bunden af siden) */
+  animation: site-progress linear both;
+
+  /* den skal ikke være på tid, men derimod styret af scroll */
+  animation-timeline: scroll();
+
+  /* det er vigtigt at skrive position: fixed fordi det betyder at det er oppe i toppen og den bliver i toppen */
+  position: fixed;
+
+  /* siger hvor den skal være, den er per default i center men vi vil gerne have at den starter ude til venstre */
+  transform-origin: 0 0;
+
+  /* for at være sikker på barne altid er yderst skriver man tyspisk et z-indeks på 1000, det er sjældent man skriver det så højt men på 1000 er den helt fremme - ellers vil man normalt give spring af 10 */
+  z-index: 1000;
+}
+
+/* nu skal vi lave keyframes til den, og vi kalder den "site-progress"  */
+/* vi siger den skal starte (scale starter per default i midten af siden, men ved at sige 0 i højden og en i siderne så er det kun siderne der vokser */
+/* vi skriver kun from (og ikke også to), fordi baren som udgangspunkt er fyldt helt ud */
+@keyframes site-progress {
+  from {
+    scale: 0 1;
+  }
+}
+
+
+
+
+
+/* mikkels styles */
+
+/* margin-block er i top og bund */
+
+/* #frontpage h1 {
+  font-size: 1rem;
+  margin-block: 3rem 2rem;
+  text-align: center;
+} */
+
+/* hvis jeg vil lave animation på mine h2´er på min forside */
+
+/* #frontpage h2 {
+  animation: effect ease-out both 2s; */
+
+  /* hvis jeg gerne vil have den tli at kontrollere animationen med scroll. typisk vil man burge scroll når det man vil animere på er der til at starte med når man kommer ind på siden */
+  /* animation-timeline: scroll;
+
+  animation-range: 0 35%;
+} */
+
+/* @keyframes effect { */
+  /* de skal ende hvor jeg har dem, så derfor er det from, fordi vi vil ahve en effekt i hvordan de kommer ind på deres plads */
+  /* jeg vil gerne have min tekst til at slide ind fra venstre */
+  /* from {
+    translate: -30vw;
+    
+  }
+} */
+
+/* hvis jeg gerne ville have dem til at komme nederst og op i stedet for, så kan jeg få dem til at bevæge sig på y-aksen (translate *
+translate: 0 20vh;

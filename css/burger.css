@@ -12,23 +12,30 @@
   margin-bottom: 5px;
   transition: 0.2s linear;
 }
+
+/* vises ikke når skærmen er større end 800px */
 .burger {
   display: none;
 }
 @media screen and (width < 800px) {
   .menu {
-    /* display: none; */
+    display: none;
   }
   .logo {
     flex: 0 0 50vw;
   }
+
+  /* vi sætter display block for at få burgeren frem når skærmen er mindre end 800px */
   .burger {
-    /* display: block; */
+    display: block;
     background-color: transparent;
     border: 0;
     flex: 0 0 auto;
     margin: 0 20px;
   }
+
+  /* når js sætter active på, så roterer stregerne */
+
   .burger.active .line:nth-child(1) {
     transform: rotate(45deg) translate(5px, 5px);
     transition: 0.2s linear;
@@ -41,6 +48,9 @@
     transform: rotate(-45deg) translate(5px, -5px);
     transition: 0.2s linear;
   }
+
+  /* display: block; gør at når nav får active classen på (hvilket den gør når vi klikker på burgeren, for det har vi sørget for i js), så vises burgermenuen */
+  /* clamp bruges til at sætte en minimums værdi og en maksimums værdi. vw betyder viewport width */
   nav.active .menu {
     display: block;
     background-color: var(--color-menu-bg);

@@ -10,8 +10,24 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/burger.css">
   <link rel="stylesheet" href="css/cards.css">
-  <link rel="stylesheet" href="css/form.css">
+  <link rel="stylesheet" href="css/forms.css">
   <link rel="icon" type="image/png" href="img/fav.png">
+
+  <!-- fonte -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gotu&family=Joti+One&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gotu&family=Ribeye+Marrow&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&display=swap" rel="stylesheet">
+
+
   <title>Emergency Site</title>
 </head>
 
@@ -19,11 +35,12 @@
   <header>
     <nav>
       <div id="logotype-wrapper" class="logo">
-        <a href="index.html"> LOGO-TYPE </a>
+        <a href="index.html"> <img src="logo.webp" alt="logo"> </a>
       </div>
       <ul class="menu">
-        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
-        <li><a class="menuItem" href="register.html">Indberet</a></li>
+        <li><a class="menuItem" href="instruction.html">Guide</a></li>
+        <li><a class="menuItem" href="register.html">Kontakt</a></li>
+        <li><button class="dark_light_btn menuItem">Dark mode</button></li>
       </ul>
       <button class="burger">
         <span class="line"></span>
@@ -34,24 +51,82 @@
   </header>
 
   <main>
-    <h1>INDBERET</h1>
+    <h1 class="kontakt_overskrift">Kontaktformular</h1>
     <section id="form-section">
       <article id="form-info">
-        <h2>Overskrift</h2>
-        <p>Tekst</p>
+        <h2> Opret profil </h2>
+        <p> Vores experter står klar til at hjælpe dig. </p>
       </article>
-      <form id="webform"></form>
+
+      <form id="webform">
+
+        <fieldset class="fieldset">
+
+          <legend>
+            <h3> Udfyld felterne </h3>
+          </legend>
+
+          <div class="form-group">
+            <label for="first_name"> Fornavn </label>
+            <input type="text" id="first_name" name="first_name" required />
+            <p class="error-message">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="last_name"> Efternavn </label>
+            <input type="text" id="last_name" name="last_name" />
+            <p class="error-message">Please enter a value </p>
+          </div>
+
+          <div class="form-group">
+            <label for="email"> E-mail </label>
+            <input type="email" id="email" name="email" required />
+            <p class="error-message">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="text"> Skriv en besked til os </label>
+            <textarea id="text" name="text" rows="7" required></textarea>
+            <p class="error-message">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="terms">
+              <input type="checkbox" id="terms" name="accept_terms" value="yes" required />
+              Accept terms
+            </label>
+            <p class="error-message">Please tick the box</p>
+          </div>
+
+          <button> Send </button>
+
+        </fieldset>
+
+      </form>
+
+
+
     </section>
     <section id="form-summary">
-      <h2>Summary</h2>
+      <h2 class="summary">Summary</h2>
       <article>
-        <p class="placeholder">Opsummering</p>
+        <p class="placeholder"></p>
+        <p> Fornavn: <span class="first_name_output"> </span></p>
+        <p> Efternavn: <span class="last_name_output"> </span></p>
+        <p> E-mail: <span class="email_output"> </span></p>
+        <p> Besked: <span class="text_output"> </span></p>
       </article>
     </section>
   </main>
   <footer>
     <nav>
       <ul>
+        <li><a href="#">Lavet af Sara Kvistgaard Wæber</a></li>
+        <!-- <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
@@ -61,16 +136,14 @@
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-      </ul>
-      <ul>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>-->
       </ul>
     </nav>
   </footer>
+
 </body>
+
+<script src="js/register.js"></script>
+<script src="darkmode.js"></script>
 
 </html>

@@ -30,3 +30,171 @@
   margin: 0 0 1.2rem 0;
   padding: 0;
 }
+
+#hto_summary {
+  background-color: light-dark(#f9f5ea, #f9f5ea);
+}
+
+/*********************************** egne styles *******************************************/
+
+/* farven på checkboxen */
+form {
+  accent-color: rgb(50, 100, 50);
+}
+
+fieldset {
+  margin-top: 2rem;
+  display: grid;
+}
+
+h3 {
+  margin-left: 10px;
+  margin-right: 8px;
+}
+
+label {
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 8px;
+}
+
+legend {
+  margin-bottom: 1rem;
+}
+
+input {
+  border: 1px, solid, black;
+  border-radius: 5px;
+  box-shadow: 1px 1px 1px rgb(25, 50, 25);
+  padding: 6px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+textarea {
+  border: 1px, solid, black;
+  border-radius: 5px;
+  box-shadow: 1px 1px 1px rgb(25, 50, 25);
+  padding: 6px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+/* det der får alting til at stå pænt under hinanden */
+.form-group {
+  display: grid;
+  margin-bottom: 3rem;
+}
+
+/* man kan godt samle de elementer som har den samme style, de skal bare hvae et komma imellem sig (så fx input, textarea, button fordi de alle har nogle af de samme styles) */
+button {
+  margin-bottom: 2rem;
+  padding: 10px;
+  border: 1px, solid, black;
+  border-radius: 5px;
+  box-shadow: 1px 1px 1px rgb(25, 50, 25);
+  cursor: pointer;
+  background-color: rgb(208, 236, 208);
+  width: 70%;
+  transition: all 0.3s ease-in-out;
+  margin: auto auto 2rem;
+  /* display: flex;
+  justify-content: center; */
+}
+
+button:hover {
+  scale: 1.2;
+  background-color: rgb(144, 193, 144);
+}
+
+.error-message {
+  color: red;
+  display: none;
+}
+
+.form-group:has(:user-invalid) {
+  input {
+    outline: 2px solid red;
+    border-color: darkred;
+  }
+  .error-message {
+    display: block;
+  }
+}
+
+/* for blandt andet "accept terms" til at så lige ud fra checkboxen, da align-items centrerer på y-aksen */
+label:has(input) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* laver en lille rød stjerne ud fra de steder hvor der i html´en er tilføjet en "required" */
+.form-group:has(:required) {
+  label::after {
+    content: " *";
+    color: red;
+  }
+}
+
+.kontakt_overskrift {
+  font-size: 2rem;
+  line-height: 180%;
+  margin: 2rem;
+  font-family: "Joti One", serif;
+  color: var(--overskrift);
+  -webkit-text-stroke: 0.5px black;
+}
+
+#register h2 {
+  font-family: "Ribeye Marrow", serif;
+  -webkit-text-stroke: 0.3px black;
+  letter-spacing: 3px;
+  margin: 2rem;
+  font-size: 1.2rem;
+  text-align: left;
+  margin-left: 2rem;
+}
+
+#register p {
+  margin: 2rem;
+  font-family: "Inika", serif;
+  line-height: 150%;
+}
+
+.fieldset h3 {
+  margin: 2rem;
+  font-family: "Inika", serif;
+  line-height: 150%;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.form-group input,
+label,
+textarea {
+  margin-inline: 2rem;
+  font-family: "Inika", serif;
+}
+
+.form-group label {
+  margin-top: 3rem;
+}
+
+#form-summary p {
+  margin: 2rem;
+  font-family: "Inika", serif;
+  line-height: 150%;
+}
+
+#form-summary .summary {
+  margin-left: 5rem;
+}
+
+/* #form-summary :first-of-type p {
+  margin-top: 6rem;
+} */
+
+/* #form-summary h2 {
+  text-align: left;
+} */

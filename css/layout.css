@@ -5,16 +5,20 @@ body {
   min-height: 100vh;
   margin: 0 auto;
 }
-main {
+#instruction main,
+#register main {
   display: grid;
   row-gap: 1rem;
 }
-main > *:not(:first-child) {
+
+#instruction main > *:not(:first-child),
+#register main > *:not(:first-child) {
   margin: 0 1rem;
 }
-main {
+/* main {
   grid-template-rows: min-content min-content 1fr min-content;
-}
+} */
+
 #instruction main {
   grid-template-rows: min-content min-content min-content 1fr min-content;
 }
@@ -28,6 +32,7 @@ header {
   grid-row: 1;
   display: grid;
   grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+  height: 110px;
 }
 header nav,
 footer nav {
@@ -48,6 +53,7 @@ header ul {
   height: 100%;
   width: clamp(175px, 50%, 300px);
 }
+
 footer ul {
   flex-direction: column;
   padding-left: 1rem;
@@ -60,13 +66,129 @@ footer ul {
   #register > main {
     grid-template-columns: 5fr 3fr;
     grid-template-rows: auto auto 1fr auto;
-  }
 
-  .qr {
-    order: 1;
-  }
+    .qr {
+      order: 1;
+    }
 
-  h1 {
-    grid-column: 1 / -1;
+    h1 {
+      grid-column: 1 / -1;
+    }
   }
 }
+
+/******************* egen styling af forsiden *****************/
+
+.forside_teaser {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.forside_teaser img {
+  grid-column: 1;
+}
+
+.forside_teaser p,
+button {
+  align-self: center;
+}
+
+/* laver grid på hele forsiden */
+
+.grid2-1 {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 30px;
+}
+
+/* border rundt om popover artiklerne */
+.artikel_popover {
+  border: 1px solid black;
+  margin: 2rem;
+}
+
+/* nu vil vi have indhodlet til at være på midten med luft i siderne, ligesom der er oppe i headeren */
+/* grid-template-columns: 1fr minmax(300px, 1200px) 1fr; betyder at der er 1fr i hver side og det inde i midten skal være mellem 300-1200 px */
+
+#frontpage main {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+
+/* siger at alt det inde i frontpage main skal være inde i mit grid column 2/3. Stjernen betyder "alle ting" */
+
+#frontpage main > * {
+  grid-column: 2/3;
+}
+
+#frontpage .breakingnews {
+  grid-column: 1/-1;
+}
+
+#frontpage .fullheight_color {
+  display: grid;
+  grid-template-rows: 1/-1;
+  background-color: #95ab82;
+  margin: 0.3rem;
+}
+
+/* .venstrecol {
+  align-self: center;
+} */
+
+/* rem betyder root størrelsen. rem bruges til fonte, og til alt der har med fonte at gøre - x også til afstanden mellem p´er og h1´ere osv.
+pixels bruges til alt andet 
+procenter bruges til primært når det er indenfor et afgrænset område - fx når vi siger width:100%, og man bruger det aldrig i højden  */
+
+/***************************** Styling til mikkels version *****************************'*/
+
+/* .grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+} */
+
+/* nu vil vi have indhodlet til at være på midten med luft i siderne, ligesom der er oppe i headeren */
+/* grid-template-columns: 1fr minmax(300px, 1200px) 1fr; betyder at der er 1fr i hver side og det inde i midten skal være mellem 300-1200 px */
+
+/* #frontpage main {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+}
+
+/* siger at alt det inde i frontpage main skal være inde i mit grid column 2/3. Stjernen betyder "alle ting" */
+/* #frontpage main > * {
+  grid-column: 2/3;
+} */
+
+/* skal have min section nummer to til at gå helt ud til kanten, og bagefter beder vi indhodlet om at ligge sig i midten */
+/* inde i html´en har vi sat en div om indholdet. Det er vi nødt til fordi vi beder section om at fylde dte hele, så for at få fat i indhodlet er vi nødt til at sætte en div om */
+
+/* #frontpage .fullwidth {
+  background-color: red;
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 1200px) 1fr;
+} */
+
+/* #frontpage .fullwidth > * {
+  grid-column: 2/3;
+} */
+
+/* laver grid på sectionen med de tre artikler, for at lægge dem ved siden af hinanden */
+
+/* .grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+} */
+
+/* hvis man vil lave en farvet bjælke, kan man gøre ligeosm vi har gjort med fullwidth men bar epå en tom div. Det er bare vigitigt at man så sætter en højde på div´en for ellers vil man ikke kunnne se den */
+/* lige nu er popover´eren ikke inde på midten, hvis man gerne vil have den til det så skal man skrive margin:auto på popover funktionen */
+/* til ovenover fortsat: 
+
+[popover] {
+margin: auto
+} 
+
+Man kan også lave andre regler på popover funktionen, fx lave en max-width på billederne inde i popover funktionen eller andet
+*/

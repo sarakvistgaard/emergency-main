@@ -6,3 +6,5 @@ function burgerClick() {
   burger.classList.toggle("active");
   nav.classList.toggle("active");
 }
+
+// toggle tænder og slukker, og tilføjer classen "active" til burger og nav

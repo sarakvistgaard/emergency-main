@@ -1,0 +1,70 @@
+/* laver en class som skal have funktionen fade in */
+
+/* .fadeIn {
+  animation: fadeIn 3s ease-in;
+}
+
+/* nu laver jeg en keyframe for at definere det forløb som jeg har kaldt fadeIn */
+
+/* @keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+} */
+
+/* nu skal jeg bare sætte min class (.fadeIn)  */
+
+.hide {
+  visibility: hidden;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.fadeIn {
+  animation: fadeIn 2s ease-in;
+}
+
+.animation_bar {
+  animation: news 10s linear infinite;
+}
+
+@keyframes news {
+  0% {
+    transform: translate(-120%);
+  }
+
+  100% {
+    transform: translate(200%);
+  }
+}
+
+/* 100% {
+    transform: translate(0);
+  } */
+/* }
+
+/* .animation_bar_in {
+  animation: news_in 15s linear 1;
+}
+
+@keyframes news_in {
+  100% {
+    transform: translate(100%);
+  } */
+
+/* 100% {
+    transform: translate(0);
+  } */
+/* } */

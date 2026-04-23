@@ -10,7 +10,23 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/burger.css">
   <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/animationer.css">
   <link rel="icon" type="image/png" href="img/fav.png">
+
+  <!-- fonte -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gotu&family=Joti+One&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gotu&family=Ribeye+Marrow&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&display=swap" rel="stylesheet">
+
   <title>Emergency Site</title>
 </head>
 
@@ -18,46 +34,408 @@
   <header>
     <nav>
       <div id="logotype-wrapper" class="logo">
-        <a href="index.html"> LOGO-TYPE </a>
+        <a href="index.html"> <img src="logo.webp" alt="logo"></a>
       </div>
+
+
       <ul class="menu">
-        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
-        <li><a class="menuItem" href="register.html">Indberet</a></li>
+        <li><a class="menuItem" href="instruction.html">Guide</a></li>
+        <li><a class="menuItem" href="register.html">Kontakt</a></li>
+        <li><button class="dark_light_btn menuItem">Dark mode</button></li>
       </ul>
+
       <button class="burger">
         <span class="line"></span>
         <span class="line"></span>
         <span class="line"></span>
       </button>
     </nav>
+
+
+
   </header>
 
   <main>
+
+    <div class="breakingnews">
+      <div>
+        <p class="animation_bar"> BREAKING NEWS: STUERNE I DANMARK FYLDES MED VAND FRA GRÆDENDE PLANTER </p>
+      </div>
+    </div>
+
+
+    <div class="grid2-1">
+
+      <div class="venstrecol">
+
+        <section>
+
+          <h1 class="overskriftforside">Velkommen til GREENGROW - vi hjælper dig og din plante ud af jeres nødsituation
+          </h1>
+          <h2 class="underrubrik">Er du også vågnet op til at dine planter græder, og frygter du at din underbo banker
+            på døren pga. vandskade? <br>
+            Frygt ej! Her på siden finder du alt den information du har brug for.</h2>
+
+        </section>
+
+        <section>
+
+          <article class="artikel_infografik forside_teaser grid1-1">
+            <div class="farvetkolonne">
+              <img src="infografik_teaser.webp" alt="plante">
+            </div>
+            <div class="col2">
+              <h3 class="teaser_overskrift"> Risikerer du vandskade fordi din plante græder - her er hvad du kan gøre
+              </h3>
+              <p> "Flere og flere danskere vågner op til at deres planter græder, og det er simpelthen fordi vi ikke
+                passer godt nok på dem" - udtaler planteekspert. Her er tre hurtige løsninger til dig der gerne vil
+                muntre din
+                plante op inden din underbo klager over vandskade. </p>
+              <div class="svg_knap_div">
+                <a class="svg_knap" href="instruction.html">Se mere</a>
+              </div>
+            </div>
+          </article>
+
+        </section>
+
+        <section>
+
+          <article class="artikel_form forside_teaser grid1-1">
+            <div class="farvetkolonne">
+              <img src="planteskoel.webp" alt="planteekspert">
+            </div>
+            <div class="col2">
+              <h3 class="teaser_overskrift"> Har du brug for hjælp - kontakt vores eksperter </h3>
+              <p>Nogle gange har man bare brug for hjælpende hånd. Vores eksperter er uddannede fra Planteskole
+                København, og står klar til at svare på alle dine spørgsmål.</p>
+              <div class="svg_knap_div">
+                <a class="svg_knap" href="register.html">Se mere</a>
+              </div>
+            </div>
+          </article>
+
+        </section>
+
+      </div>
+
+
+      <div class="fullheight_color">
+
+        <section>
+
+
+
+          <article class="artikel_popover">
+            <img src="horoskop_billede.webp" alt="horoskop">
+            <h3 class="artikel_overskrift"> Din plantes horoskop betyder mere end du tror </h3>
+            <p class="p_artikler"> Du har prøvet det hele. Vandet regelmæssigt. Givet lys. Måske endda sagt “godmorgen”
+              et par gange. Og
+              alligevel… står
+              din plante der og dømmer dig. Tavst. Grønt. Passivt aggressivt.
+              Måske er problemet ikke dig. Måske er det, at du aldrig har spurgt: Hvilket stjernetegn er min plante
+              egentlig?
+            </p>
+            <button class="artikel_knap" popovertarget="artikel2_popover">Læs mere</button>
+
+            <div id="artikel2_popover" popover>
+
+              <h3> Din plantes horoskop betyder mere end du tror </h3>
+              <p class="underrubrik"> Du har prøvet det hele. Vandet regelmæssigt. Givet lys. Måske endda sagt
+                “godmorgen” et par gange. Og
+                alligevel… står
+                din plante der og dømmer dig. Tavst. Grønt. Passivt aggressivt.
+                Måske er problemet ikke dig. Måske er det, at du aldrig har spurgt: Hvilket stjernetegn er min plante
+                egentlig?
+                <img src="horoskop_billede.webp" alt="billede">
+              <h4> Planter har personligheder - og de er skrevet i stjernerne</h4>
+              <p> Vi mennesker har længe brugt horoskoper til at forstå hinanden (og undskylde vores dårlige
+                beslutninger). Så hvorfor
+                ikke gøre det samme med planter?</p>
+              <ul class="liste">
+                <li> Vædder-planten: Vokser hurtigt, men bliver hurtigt utålmodig og smider blade, hvis
+                  den keder sig
+                </li>
+                <li> Tyr-planten: Elsker stabilitet - flytter du den én centimeter, går den i følelsesmæssig lockdown
+                </li>
+                <li> Tvilling-planten: Skifter humør hurtigere end du kan sige “overvanding”</li>
+                <li>Skorpion-planten: Intens. Mystisk. Sandsynligvis sur på dig af en grund, du aldrig finder ud af</li>
+              </ul>
+
+              <p> Hvis din plante opfører sig uforudsigeligt, er det måske ikke dårlig pleje - det er bare kosmisk
+                drama.</p>
+
+              <h4> Sådan læser du din plantes behov i stjernerne</h4>
+              <p>Start med at finde ud af, hvornår du fik din plante. Ja, det er dens “fødselsdag”. Derfra kan du
+                begynde
+                at tilpasse din pleje. Vand kun under “emotionelt stabile” månefaser (eller når du selv husker det).
+                Undgå at ompotte
+                under Merkur i retrograd - din plante vil aldrig tilgive dig. Match din plantes energi: er den ild,
+                jord, luft eller
+                vand? (eller bare… meget dramatisk?). Det handler ikke om videnskab. Det handler om vibe.</p>
+
+              <h4> Når du og din plante endelig forstår hinanden</h4>
+              <p> Forestil dig et hjem, hvor dine planter trives, fordi du endelig respekterer deres astrologiske behov.
+                Ingen flere passive-aggressive visne blade. Ingen flere tavse anklager fra vindueskarmen. Bare harmoni.
+                Balance. Og måske en plante, der ikke længere ghoster dig følelsesmæssigt. Så næste gang din plante ser
+                lidt… dømmende ud, så spørg ikke “hvad mangler du?”
+                Spørg i stedet: “Er du okay, eller er det bare Saturn?”</p>
+
+              <button class="artikel_knap" popovertarget="artikel2_popover">Luk</button>
+            </div>
+
+
+          </article>
+
+          <article class="artikel_popover">
+            <img src="plantsfeeltoo.webp" alt="trist plante">
+            <h3 class="artikel_overskrift"> Uvenskab i hjemmet skaber dårlig trivsel for planterne</h3>
+            <p class="p_artikler"> Når planterne begynder at græde i vindueskarmen, er det måske på tide at spørge, om
+              de mangler vand -
+              eller bare lidt mere kærlighed </p>
+
+            <button class="artikel_knap" popovertarget="artikel3_popover">Læs mere</button>
+
+            <div id="artikel3_popover" popover>
+
+              <h3> Uvenskab i hjemmet skaber dårlig trivsel for planterne</h3>
+              <p class="underrubrik"> Når planterne begynder at græde i vindueskarmen, er det måske på tide at spørge,
+                om de mangler vand -
+                eller bare
+                lidt mere kærlighed </p>
+              <img src="plantsfeeltoo.webp" alt="billede">
+              <h4> Når stemningen bliver tung, mærker planterne det først</h4>
+              <p> Har du nogensinde lagt mærke til, hvordan dine planter begynder at hænge lidt med bladene, når der har
+                været dårlig stemning derhjemme? Det er ikke tilfældigt. Planter lever ikke bare af vand og lys – de
+                lever også af
+                den energi, der omgiver dem. Diskussioner, spændinger og uvenskab kan sætte sig i rummet som en usynlig
+                tåge. Og dine planter? De
+                suger det hele til sig. Selvom de ikke siger noget, registrerer planter stemninger i hjemmet. Hævede
+                stemmer kan skabe uro i
+                deres vækst. Tavshed og kulde kan få dem til at “lukke sig inde”. Negative energier kan vise sig som
+                visne eller
+                misfarvede blade. De fungerer næsten som små, grønne barometre for hjemmets trivsel.</p>
+
+              <h4>Sådan skaber du ro – for både dig og dine planter</h4>
+              <p> Hvis dine planter mistrives, kan løsningen være mere menneskelig end botanisk. Skab fredelige
+                øjeblikke i hjemmet – også når det er svært. Luft ud, både fysisk og mentalt. Brug tid i stilhed nær
+                dine planter. Tal venligt –
+                også når du er frustreret. Når roen vender tilbage, gør livsglæden det ofte også – for jer alle.</p>
+
+              <h4> Et hjem i balance giver planter i blomstring</h4>
+              <p> Når relationerne i hjemmet er i balance, sker der noget magisk. Planterne retter sig op, får ny energi
+                og begynder at trives igen. Det er en stille påmindelse om, at trivsel ikke kun handler om det, vi giver
+                – men også om det, vi
+                udstråler. Så næste gang en plante ser lidt trist ud, kan det være værd at spørge:
+                Er det egentlig planten… eller stemningen omkring den?</p>
+
+              <button class="artikel_knap" popovertarget="artikel3_popover">Luk</button>
+            </div>
+
+          </article>
+
+
+          <article class="artikel_popover">
+            <img src="moodyplante.webp" alt="plante">
+
+            <h3 class="artikel_overskrift"> Lær at få din plante til at gro trods dens humørsvingninger </h3>
+            <p class="p_artikler"> En guide til at forstå dine planters følelsesliv og skabe de rette rammer for trivsel
+              gennem
+              opmærksomhed,
+              nærvær og en
+              bedre forståelse af deres signaler </p>
+            <button class="artikel_knap" popovertarget="artikel1_popover">Læs mere</button>
+
+            <div id="artikel1_popover" popover>
+
+              <h3> Lær at få din plante til at gro trods dens humørsvingninger </h3>
+              <p class="underrubrik"> En guide til at forstå dine planters følelsesliv og skabe de rette rammer for
+                trivsel gennem
+                opmærksomhed,
+                nærvær og en
+                bedre forståelse af deres signaler </p>
+              <img src="moodyplante.webp" alt="billede">
+              <h4> Når dine planter græder - og hvorfor du bør tage det alvorligt</h4>
+              <p>
+                Du træder ind ad døren, og der står din plante - stille, tung i bladene og måske med små dråber, der
+                ligner tårer. Det er ikke blot indbildning. Dine stueplanter reagerer på din tilstedeværelse, din omsorg
+                og ikke mindst
+                din forsømmelse. Når en plante begynder at “græde”, er det et tegn på, at noget ikke er, som det skal
+                være. Måske føler
+                den sig overset, eller måske er den overvældet af sine omgivelser. Ligesom mennesker påvirkes planter af
+                det miljø, de
+                befinder sig i, og deres tilstand kan ændre sig i takt med de påvirkninger, de udsættes for.</p>
+
+              <h4> Forstå din plantes følelser</h4>
+              <p> Planter udtrykker sig ikke med ord, men deres signaler er tydelige for den, der vælger at lægge mærke
+                til dem. Hængende
+                blade kan vidne om træthed eller mangel på energi, mens gule nuancer ofte peger på en form for ubalance.
+                Når bladspidserne tørrer ud, kan det tolkes som et tegn på forsømmelse, og de små “tårer” på bladene
+                fremstår som et stille kald på opmærksomhed.
+                Din plante kommunikerer konstant med dig. Spørgsmålet er derfor ikke, om den forsøger at fortælle dig
+                noget, men om du er villig til at lytte.</p>
+
+              <h4> Sådan trøster du din plante</h4>
+              <p> Når en plante viser tegn på mistrivsel, kræver det mere end blot praktisk pleje. Det kræver
+                opmærksomhed
+                og nærvær. At vande med omtanke er centralt, da både for meget og for lidt kan skabe ubalance. Samtidig
+                spiller omgivelserne en væsentlig rolle; stabile lysforhold og en rolig temperatur kan være afgørende
+                for plantens velbefindende.
+                Derudover har din egen tilstedeværelse betydning. Når du taler roligt og tager dig tid til at være nær
+                planten, skabes
+                der en form for forbindelse. Selv en let berøring af bladene kan virke beroligende. Pleje handler
+                således ikke kun om
+                det fysiske, men også om relationen mellem dig og planten.</p>
+
+              <h4> Når din plante blomstrer igen</h4>
+              <p> Når du begynder at forstå og reagere på din plantes signaler, vil du ofte opleve en tydelig
+                forandring.
+                Planten retter sig op, bladene får ny glans, og væksten tager til. Denne udvikling er ikke tilfældig,
+                men et resultat af den opmærksomhed og forståelse, du har investeret.
+                Det understreger, at trivsel ikke alene afhænger af de ressourcer, vi giver, men også af den måde, vi er
+                til
+                stede på. Næste gang din plante viser tegn på tristhed, kan det derfor være værd at overveje, om årsagen
+                findes i
+                selve plejen - eller i den stemning, der omgiver den.</p>
+
+              <button class="artikel_knap" popovertarget="artikel1_popover">Luk</button>
+            </div>
+
+          </article>
+
+        </section>
+
+      </div>
+
+    </div>
+
+    <!-- Mikkels version: -->
+    <!-- section er en måde at inddele på, og er rent semantisk, det er altså ligesom at man ofte grupperer alt sport eller vejr sammen i en nyhedsapp, og inde i det vil der nok ligge andre sectioner inde i -->
+    <!-- i en section hænger det oftest ikke sammen med en anden section, det er en måde at gruppere hvad der hører sammen -->
+
+    <!-- skal indeholde 3 artikler, med popover effekt. En der fører til vores nærkontakt siden. Og en der fører til vores Indberet side -->
+
+    <!-- sætter dem i div for at de sætter sig ved siden af hinanden -->
+    <!-- <section>
+      <h1>Overskrift</h1>
+      <div class="grid_1-1">
+        <img src="artikel1.png" alt="billede">
+        <div>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam veniam debitis tenetur enim, quae
+            laudantium
+            illum beatae molestias corporis quas exercitationem asperiores architecto esse aut aspernatur blanditiis
+            inventore minus atque.</p>
+          <a href="instruction.html">Lær om zombier</a>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- nu skal vi have en ny section  -->
+
+    <!-- <section>
+      <div>
+
+        <div class="grid_1-1">
+          <img src="artikel1.png" alt="billede">
+          <div>
+            <h2>Overskrift</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam veniam debitis tenetur enim, quae
+              laudantium
+              illum beatae molestias corporis quas exercitationem asperiores architecto esse aut aspernatur blanditiis
+              inventore minus atque.</p>
+            <a href="register.html">Fortæl om zombier</a>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Nu laver vi de tre artikler som der skal sætter en popover funktion på. Vi sætter popovertarget på de knapper osm skal kunne lukke popover også -->
+    <!-- det der står inde i div´en er det som vil poppe op -->
+    <!-- som skal have en farve helt ud til kanten (laves med css) -->
+
+    <!-- <section class="fullwidth">
+
+      <div class="grid_1-1-1">
+        <article>
+          <h2>Artikel 1</h2>
+          <img src="artikel1.png" alt="billede">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <button popovertarget="artikel1_popover">Læs mere</button>
+          <div id="artikel1_popover" popover>
+            <button popovertarget="artikel1_popover">Luk</button>
+            <h2>Artikel 1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In ipsa temporibus error minima dolorum sunt
+              porro
+              commodi, est optio, laboriosam architecto amet cum aliquid reiciendis ea praesentium sit! Temporibus,
+              architecto.</p>
+            <img src="artikel1.png" alt="billede">
+          </div>
+        </article> -->
+    <!-- 
+        <article>
+          <h2>Artikel 2</h2>
+          <img src="artikel1.png" alt="billede">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+          <button popovertarget="artikel2_popover">Læs mere</button>
+          <div id="artikel2_popover" popover>
+            <button popovertarget="artikel2_popover">Luk</button>
+            <h2>Artikel 1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In ipsa temporibus error minima dolorum sunt
+              porro
+              commodi, est optio, laboriosam architecto amet cum aliquid reiciendis ea praesentium sit! Temporibus,
+              architecto.</p>
+            <img src="artikel1.png" alt="billede">
+          </div>
+        </article> -->
+
+    <!-- <article>
+          <h2>Artikel 3</h2>
+          <img src="artikel1.png" alt="billede">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+          <button popovertarget="artikel3_popover">Læs mere</button>
+          <div id="artikel3_popover" popover>
+            <button popovertarget="artikel3_popover">Luk</button>
+            <h2>Artikel 1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In ipsa temporibus error minima dolorum sunt
+              porro
+              commodi, est optio, laboriosam architecto amet cum aliquid reiciendis ea praesentium sit! Temporibus,
+              architecto.</p>
+            <img src="artikel1.png" alt="billede">
+          </div>
+        </article>
+
+      </div>
+    </section> -->
+
 
   </main>
 
   <footer>
     <nav>
       <ul>
+        <li><a href="#">En side lavet af Sara Kvistgaard Wæber</a></li>
+        <!-- <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li> -->
       </ul>
       <ul>
+        <!-- <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li> -->
       </ul>
       <ul>
+        <!-- <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
-        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li> -->
       </ul>
     </nav>
   </footer>
+
+  <script src="darkmode.js"></script>
+  <script src="js/burger.js"></script>
+
 </body>
 
 </html>
